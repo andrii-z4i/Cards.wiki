@@ -8,4 +8,4 @@ Service will have REST api, AngularJs based UI, and iOs and Android apps in futu
 
 You are welcome to join my project.
 
-[DataBase scheme](DataBase-scheme.md)
+[DataBase scheme](https://github.com/andrii-z4i/Cards/wiki/DataBase-scheme.md)
