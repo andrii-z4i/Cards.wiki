@@ -28,8 +28,16 @@ Requirements
 
 ## Monetisation
 
-* User can sell his database of phrase and translations cards
-* User can set any price for his package;
-* We will take percentage from each transactions
-* User should have PayPal account?
+System has 2 different types of users:
+* free account
+* paid account
+
+### Free user
+
+* Has limited number of phrases in system
+* Has limited number of translation cards in system
+
+### Paid account
+
+* Has no limits for phrases and cards in system
 
