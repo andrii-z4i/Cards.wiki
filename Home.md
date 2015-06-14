@@ -12,7 +12,7 @@ Service will have
 
 You are welcome to join my project.
 
-![High level overview](./imgs/HL.overview.png)
+![High level overview](https://raw.githubusercontent.com/wiki/andrii-z4i/Cards/imgs/HL.overview.png)
 
 [DataBase scheme](DataBase-scheme)
 
