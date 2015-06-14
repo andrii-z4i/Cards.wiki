@@ -12,6 +12,8 @@ Service will have
 
 You are welcome to join my project.
 
+![High level overview](imgs/HL.overview.png)
+
 [DataBase scheme](DataBase-scheme)
 
 [Requirements](Requirements)
